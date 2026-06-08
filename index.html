@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SunHaus – Solar Energy Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#" class="nav__logo">
+        <span class="logo-icon">☀</span>
+        <span>SunHaus</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--primary nav__cta">Get a Free Quote</a>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__grid"></div>
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__content" data-animate="fade-up">
+        <div class="hero__badge">
+          <span class="badge-dot"></span>
+          #1 Solar Installation Company
+        </div>
+        <h1 class="hero__title">
+          Power Your World<br/>
+          <span class="text-gradient">With Clean Solar</span><br/>
+          Energy
+        </h1>
+        <p class="hero__sub">
+          Affordable, efficient and stress-free solar installations for homes and businesses. Save up to 90% on electricity bills — guaranteed.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary btn--lg">
+            <span>Get Free Quote</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#how" class="btn btn--ghost btn--lg">
+            <span class="play-icon">▶</span>
+            How It Works
+          </a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num" data-count="5000">0</span><span class="stat__unit">+</span>
+            <span class="stat__label">Installations</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num" data-count="90">0</span><span class="stat__unit">%</span>
+            <span class="stat__label">Avg. Bill Reduction</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num" data-count="25">0</span><span class="stat__unit">yr</span>
+            <span class="stat__label">Panel Warranty</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual" data-animate="fade-left">
+        <div class="hero__card-wrap">
+          <div class="hero__panel-img">
+            <div class="panel-grid">
+              <div class="panel-cell" style="--d:0s"></div>
+              <div class="panel-cell" style="--d:.1s"></div>
+              <div class="panel-cell" style="--d:.2s"></div>
+              <div class="panel-cell" style="--d:.05s"></div>
+              <div class="panel-cell" style="--d:.15s"></div>
+              <div class="panel-cell" style="--d:.25s"></div>
+              <div class="panel-cell" style="--d:.1s"></div>
+              <div class="panel-cell" style="--d:.2s"></div>
+              <div class="panel-cell" style="--d:.3s"></div>
+            </div>
+          </div>
+          <div class="float-card float-card--energy">
+            <div class="float-card__icon">⚡</div>
+            <div>
+              <div class="float-card__val">12.4 kW</div>
+              <div class="float-card__label">Energy Generated Today</div>
+            </div>
+          </div>
+          <div class="float-card float-card--savings">
+            <div class="float-card__icon">💰</div>
+            <div>
+              <div class="float-card__val">$284</div>
+              <div class="float-card__label">Saved This Month</div>
+            </div>
+          </div>
+          <div class="sun-ring"></div>
+        </div>
+      </div>
+    </div>
+    <!-- <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div> -->
+  </section>
+
+  <!-- LOGOS -->
+  <section class="logos">
+    <div class="container">
+      <p class="logos__label">Trusted by leading brands</p>
+      <div class="logos__track">
+        <div class="logos__inner">
+          <span>EcoGrid</span><span>SolarTech</span><span>GreenWave</span>
+          <span>SunPower</span><span>CleanEnergy Co.</span><span>BrightFuture</span>
+          <span>EcoGrid</span><span>SolarTech</span><span>GreenWave</span>
+          <span>SunPower</span><span>CleanEnergy Co.</span><span>BrightFuture</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about__inner">
+      <div class="about__visual" data-animate="fade-right">
+        <div class="about__img-wrap">
+          <div class="about__img-bg"></div>
+          <div class="about__img-card">
+            <div class="about__award">
+              <span class="award-icon">🏆</span>
+              <div>
+                <strong>Award Winning</strong>
+                <span>Best Solar Company 2024</span>
+              </div>
+            </div>
+            <div class="about__counter">
+              <span class="counter-num" data-count="15">0</span><span class="counter-plus">+</span>
+              <span class="counter-label">Years of Excellence</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about__content" data-animate="fade-left">
+        <div class="section-label">About SunHaus</div>
+        <h2 class="section-title">We Make Solar Simple, Affordable &amp; Effective</h2>
+        <p class="section-body">
+          At SunHaus, we believe switching to solar should be simple, affordable, and stress-free. Our team is passionate about helping homeowners and businesses harness the power of the sun to save money and reduce their carbon footprint.
+        </p>
+        <p class="section-body">
+          From initial consultation to final installation and beyond, we're with you every step of the way — ensuring your system performs at its peak for decades.
+        </p>
+        <ul class="check-list">
+          <li><span class="check">✓</span> Licensed &amp; certified solar professionals</li>
+          <li><span class="check">✓</span> Custom system design for every property</li>
+          <li><span class="check">✓</span> 25-year panel warranty &amp; 10-year workmanship guarantee</li>
+          <li><span class="check">✓</span> 24/7 performance monitoring</li>
+        </ul>
+        <a href="#contact" class="btn btn--primary mt-2">Learn More About Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-label">What We Offer</div>
+        <h2 class="section-title">Our Solar Services</h2>
+        <p class="section-subtitle">End-to-end solar solutions tailored to your needs</p>
+      </div>
+      <div class="services__grid">
+        <div class="service-card" data-animate="fade-up" style="--d:0s">
+          <div class="service-card__icon">🏠</div>
+          <h3>Residential Solar</h3>
+          <p>Custom rooftop solar systems designed to power your home and dramatically cut your electricity bills.</p>
+          <a href="#contact" class="service-card__link">Learn More →</a>
+          <div class="service-card__bg"></div>
+        </div>
+        <div class="service-card" data-animate="fade-up" style="--d:.1s">
+          <div class="service-card__icon">🏢</div>
+          <h3>Commercial Solar</h3>
+          <p>Large-scale solar installations for businesses, warehouses and commercial properties.</p>
+          <a href="#contact" class="service-card__link">Learn More →</a>
+          <div class="service-card__bg"></div>
+        </div>
+        <div class="service-card" data-animate="fade-up" style="--d:.2s">
+          <div class="service-card__icon">🔋</div>
+          <h3>Battery Storage</h3>
+          <p>Store excess solar energy with our advanced battery systems for round-the-clock clean power.</p>
+          <a href="#contact" class="service-card__link">Learn More →</a>
+          <div class="service-card__bg"></div>
+        </div>
+        <div class="service-card" data-animate="fade-up" style="--d:.3s">
+          <div class="service-card__icon">📊</div>
+          <h3>Energy Monitoring</h3>
+          <p>Real-time dashboards and smart monitoring to track your energy production and savings.</p>
+          <a href="#contact" class="service-card__link">Learn More →</a>
+          <div class="service-card__bg"></div>
+        </div>
+        <div class="service-card" data-animate="fade-up" style="--d:.4s">
+          <div class="service-card__icon">🔧</div>
+          <h3>Maintenance &amp; Repair</h3>
+          <p>Expert maintenance, cleaning, and repair services to keep your system running at peak efficiency.</p>
+          <a href="#contact" class="service-card__link">Learn More →</a>
+          <div class="service-card__bg"></div>
+        </div>
+        <div class="service-card" data-animate="fade-up" style="--d:.5s">
+          <div class="service-card__icon">🌍</div>
+          <h3>Industrial Solar</h3>
+          <p>Mega-scale solar farms and industrial installations delivering massive energy independence.</p>
+          <a href="#contact" class="service-card__link">Learn More →</a>
+          <div class="service-card__bg"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how section" id="how">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-label">The Process</div>
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">From first call to full power in as little as 30 days</p>
+      </div>
+      <div class="how__steps">
+        <div class="how__step" data-animate="fade-up" style="--d:0s">
+          <div class="step-num">01</div>
+          <div class="step-icon">📞</div>
+          <h3>Free Consultation</h3>
+          <p>We assess your energy needs, roof conditions, and goals in a no-obligation consultation.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="how__step" data-animate="fade-up" style="--d:.15s">
+          <div class="step-num">02</div>
+          <div class="step-icon">📐</div>
+          <h3>Custom System Design</h3>
+          <p>Our engineers design an optimised solar system tailored specifically to your property.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="how__step" data-animate="fade-up" style="--d:.3s">
+          <div class="step-num">03</div>
+          <div class="step-icon">🔨</div>
+          <h3>Professional Installation</h3>
+          <p>Our certified team installs your system with minimal disruption — usually in just one day.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="how__step" data-animate="fade-up" style="--d:.45s">
+          <div class="step-num">04</div>
+          <div class="step-icon">🌞</div>
+          <h3>Start Saving</h3>
+          <p>Watch your bills drop from day one. Our monitoring app shows every watt you generate.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="numbers section">
+    <div class="numbers__bg"></div>
+    <div class="container numbers__inner">
+      <div class="numbers__text" data-animate="fade-right">
+        <div class="section-label light">Our Impact</div>
+        <h2 class="section-title light">Numbers That<br/>Speak For Themselves</h2>
+        <p class="section-body light">Every panel we install is a step toward a cleaner, greener planet. Here's what we've achieved together.</p>
+        <a href="#contact" class="btn btn--outline-light mt-2">Join The Movement</a>
+      </div>
+      <div class="numbers__grid" data-animate="fade-left">
+        <div class="num-card">
+          <span class="num-card__val"><span class="counter-num" data-count="5000">0</span>+</span>
+          <span class="num-card__label">Installations Complete</span>
+        </div>
+        <div class="num-card">
+          <span class="num-card__val"><span class="counter-num" data-count="48">0</span>MW</span>
+          <span class="num-card__label">Clean Energy Generated</span>
+        </div>
+        <div class="num-card">
+          <span class="num-card__val">$<span class="counter-num" data-count="12">0</span>M</span>
+          <span class="num-card__label">Saved for Customers</span>
+        </div>
+        <div class="num-card">
+          <span class="num-card__val"><span class="counter-num" data-count="32">0</span>K</span>
+          <span class="num-card__label">Tons CO₂ Offset</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-label">Portfolio</div>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">A snapshot of our recent solar installations</p>
+      </div>
+      <div class="projects__filter" data-animate="fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="industrial">Industrial</button>
+      </div>
+      <div class="projects__grid" id="projectsGrid">
+        <div class="project-card" data-category="residential" data-animate="fade-up">
+          <div class="project-card__img">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Residential</span>
+              <h3>Modern Home Install</h3>
+              <p>8.4 kW System · Los Angeles, CA</p>
+              <a href="#contact" class="btn btn--white btn--sm">View Project</a>
+            </div>
+            <div class="project-solar-icon">🏠</div>
+          </div>
+        </div>
+        <div class="project-card" data-category="commercial" data-animate="fade-up" style="--d:.1s">
+          <div class="project-card__img">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Commercial</span>
+              <h3>Office Complex</h3>
+              <p>120 kW System · Austin, TX</p>
+              <a href="#contact" class="btn btn--white btn--sm">View Project</a>
+            </div>
+            <div class="project-solar-icon">🏢</div>
+          </div>
+        </div>
+        <div class="project-card" data-category="industrial" data-animate="fade-up" style="--d:.2s">
+          <div class="project-card__img">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Industrial</span>
+              <h3>Solar Farm</h3>
+              <p>2.4 MW System · Phoenix, AZ</p>
+              <a href="#contact" class="btn btn--white btn--sm">View Project</a>
+            </div>
+            <div class="project-solar-icon">⚡</div>
+          </div>
+        </div>
+        <div class="project-card" data-category="residential" data-animate="fade-up" style="--d:.3s">
+          <div class="project-card__img">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Residential</span>
+              <h3>Villa Rooftop</h3>
+              <p>12 kW + Battery · Miami, FL</p>
+              <a href="#contact" class="btn btn--white btn--sm">View Project</a>
+            </div>
+            <div class="project-solar-icon">☀️</div>
+          </div>
+        </div>
+        <div class="project-card" data-category="commercial" data-animate="fade-up" style="--d:.4s">
+          <div class="project-card__img">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Commercial</span>
+              <h3>Retail Center</h3>
+              <p>80 kW System · Denver, CO</p>
+              <a href="#contact" class="btn btn--white btn--sm">View Project</a>
+            </div>
+            <div class="project-solar-icon">🏪</div>
+          </div>
+        </div>
+        <div class="project-card" data-category="industrial" data-animate="fade-up" style="--d:.5s">
+          <div class="project-card__img">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Industrial</span>
+              <h3>Factory Carport</h3>
+              <p>500 kW System · Seattle, WA</p>
+              <a href="#contact" class="btn btn--white btn--sm">View Project</a>
+            </div>
+            <div class="project-solar-icon">🏭</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-label">Reviews</div>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-subtitle">Real stories from real SunHaus customers</p>
+      </div>
+      <div class="testimonials__slider" id="testimonialSlider" data-animate="fade-up">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"SunHaus transformed our home. Our electricity bill dropped from $380/mo to just $42. The installation team was professional, clean, and finished in one day. Couldn't be happier!"</p>
+            <div class="testimonial-card__author">
+              <div class="author-avatar">JM</div>
+              <div>
+                <strong>James Mitchell</strong>
+                <span>Homeowner · Austin, TX</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"We installed a 120kW system across our office complex. ROI was achieved in under 4 years and we're now energy-independent. SunHaus delivered on every promise."</p>
+            <div class="testimonial-card__author">
+              <div class="author-avatar">SR</div>
+              <div>
+                <strong>Sarah Reynolds</strong>
+                <span>CEO · Reynolds Holdings</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"From the free consultation to flipping the switch, every step was seamless. The monitoring app is incredible — I check my solar stats every morning with my coffee."</p>
+            <div class="testimonial-card__author">
+              <div class="author-avatar">DK</div>
+              <div>
+                <strong>David Kim</strong>
+                <span>Homeowner · San Diego, CA</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"The battery storage solution they designed is perfect. We had three power outages this year — we didn't even notice. Total peace of mind for our family."</p>
+            <div class="testimonial-card__author">
+              <div class="author-avatar">LP</div>
+              <div>
+                <strong>Lisa Patterson</strong>
+                <span>Homeowner · Phoenix, AZ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn" aria-label="Previous">←</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section section">
+    <div class="container">
+      <div class="cta__inner" data-animate="fade-up">
+        <div class="cta__orb cta__orb--1"></div>
+        <div class="cta__orb cta__orb--2"></div>
+        <div class="section-label light">Get Started Today</div>
+        <h2 class="cta__title">Ready to Go Solar?</h2>
+        <p class="cta__sub">Join 5,000+ homeowners and businesses already saving with SunHaus. Get your free, no-obligation solar quote today.</p>
+        <div class="cta__actions">
+          <a href="#contact" class="btn btn--white btn--lg">Get Free Quote</a>
+          <a href="tel:+18001234567" class="btn btn--outline-light btn--lg">📞 1-800-SUN-HAUS</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__info" data-animate="fade-right">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Let's Talk Solar</h2>
+        <p class="section-body">Ready to make the switch? Fill out the form and one of our solar experts will reach out within 24 hours.</p>
+        <div class="contact__details">
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📍</span>
+            <div>
+              <strong>Address</strong>
+              <span>1234 Solar Lane, San Jose, CA 95101</span>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <span>1-800-SUN-HAUS</span>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <span>hello@sunhaus.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact__form-wrap" data-animate="fade-left">
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="John" required />
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Smith" required />
+              <span class="form-error"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            <span class="form-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option value="">Select a service…</option>
+              <option>Residential Solar</option>
+              <option>Commercial Solar</option>
+              <option>Battery Storage</option>
+              <option>Energy Monitoring</option>
+              <option>Maintenance &amp; Repair</option>
+              <option>Industrial Solar</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your project…"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">
+            <span>Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form-success" id="formSuccess">Thanks! We'll be in touch within 24 hours. ☀️</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo">
+          <span class="logo-icon">☀</span>
+          <span>SunHaus</span>
+        </a>
+        <p>Powering a cleaner, brighter future — one solar panel at a time.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Twitter" class="social-link">𝕏</a>
+          <a href="#" aria-label="Instagram" class="social-link">📸</a>
+          <a href="#" aria-label="LinkedIn" class="social-link">in</a>
+          <a href="#" aria-label="Facebook" class="social-link">f</a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Residential Solar</a></li>
+          <li><a href="#services">Commercial Solar</a></li>
+          <li><a href="#services">Battery Storage</a></li>
+          <li><a href="#services">Energy Monitoring</a></li>
+          <li><a href="#services">Maintenance</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer__newsletter">
+        <h4>Stay Updated</h4>
+        <p>Subscribe for solar tips and exclusive offers.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© 2024 SunHaus. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="main.js"></script>
+</body>
+</html>
